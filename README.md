@@ -6,7 +6,7 @@ nomor ayat tampil di LCD, dan tombol ulangi memutar ayat yang sama
 berulang kali sampai hafal.
 
 Video penjelasan (60 detik):
-link menyusul setelah upload
+https://youtube.com/shorts/tJzk6Xqp8hE
 
 ## Komponen
 
