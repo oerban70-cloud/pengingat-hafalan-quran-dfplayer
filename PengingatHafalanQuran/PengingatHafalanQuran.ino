@@ -1,3 +1,8 @@
+/*
+ * Video YouTube (Short): https://youtube.com/shorts/tJzk6Xqp8hE
+ * Channel: Sagalana — https://www.youtube.com/@sagalana8347
+ */
+
 // Pengingat Hafalan Al-Qur'an — ESP32 + DFPlayer Mini + 3 tombol + LCD 16x2 I2C
 //
 // Cara kerja:
